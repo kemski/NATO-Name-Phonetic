@@ -10,3 +10,4 @@ for letter in name.upper():
     for (key, value) in nato_dict.items():
         if key == letter:
             print(f"Your NATO-Alphabet letter for your Name {value}")
+
